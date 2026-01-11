@@ -1,0 +1,105 @@
+*{
+  margin:0;
+  padding:0;
+  font-family:sans-serif;
+}
+.page3-section{
+  width:100%;
+padding:60px 0;
+  background-image: url("images/whitebanner.jpg");
+  background-repeat: repeat;
+  background-position: center;
+  background-size:cover;
+}
+.page3-section p{
+  font-size: 20px;
+  padding:50px 50px 60px 60px;
+
+}
+ .container{
+  width:1170px;
+  margin: auto;
+  justify-content: space-between;
+  display:flex;
+ border:1px solid red;
+ box-shadow: 0px 0px 10px 3px lightgrey;
+background: white;
+text-align: left;
+padding:10px 0px;
+ gap:30px;
+}
+.pgsection1,
+.pgsection2,
+.pgsection3,
+.pgsection4{
+  width:200px;
+  height:150px;
+  background:black;
+  padding:20px;
+  box-shadow:0 8px 20px lightgrey;
+  border-radius:6px;
+  justify-content: space-between;
+
+}
+.page3-section{
+  margin:10px 0px;
+}
+.container p{
+  font-size:15px;
+
+}
+.conatiner:hover{
+  color:white;
+}
+.footer{
+  margin-top: 150px;
+  width:100%;
+  padding:50px 0;
+  background:#333;
+  color:#efefef;
+  display:flex;
+  justify-content: space-between;
+
+}
+
+.col-2 a{
+  display:block;
+  text-decoration: none;
+  color:#efefef;
+  margin-bottom: 10px;
+}
+.col-3 a{
+  display:block;
+  text-decoration: none;
+  color:#efefef;
+  margin-bottom: 10px;
+}
+.col-4 a{
+  display:inline;
+  align-items: center;
+  gap:20px;
+  text-decoration: none;
+  color:#efefef;
+  margin-bottom: 10px;
+}
+.col-4 img{
+  width: 20px;
+height:auto;
+}
+.footer div h3{
+  font-weight: 300;
+  margin-bottom:30px;
+  letter-spacing: 1px;
+}
+.social-icons{
+  display: flex;
+  gap:10px;
+  justify-content: center;
+  height: 40px;
+   width: 20px;
+   margin-right:10px;
+   aspect-ratio:4/3;
+   object-fit:conatin;
+   mix-blend-mode: color-burn;
+   display:inline;
+}
